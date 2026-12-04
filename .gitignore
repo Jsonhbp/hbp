@@ -1,0 +1,29 @@
+# Only reviewed project handoff files are eligible for Git sharing.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/PLAN.md
+!/STATUS.md
+!/TASKS.md
+!/DECISIONS.md
+!/config/
+/config/**
+!/config/config.example.json
+
+# Originals, revisions, review details, and device settings stay local.
+/local/
+/.work/
+/config.local.json
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/private/
+**/sensitive/
+**/data/
+**/__pycache__/
+**/.DS_Store
+**/Thumbs.db
+**/~$*

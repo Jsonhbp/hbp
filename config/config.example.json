@@ -1,0 +1,15 @@
+{
+  "project": "hbp",
+  "paths": {
+    "original_documents": "local/originals",
+    "revised_documents": "local/revised",
+    "private_review_records": "local/review"
+  },
+  "scope": {
+    "environment_approval": "unconfirmed",
+    "document_review": "unconfirmed",
+    "patient_data_processing": "unconfirmed",
+    "external_sharing": "unconfirmed",
+    "approval_reference": ""
+  }
+}
